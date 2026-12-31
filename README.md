@@ -48,8 +48,6 @@ Currently I'm interested in full-stack software development and game development
 
 I'm learning Japanese as part of my curriculum. I got the N4 certificate after the December 2025 exam.
 
-The projects in this GitHub account is mostly created by me without LLM-assisted coding tools like Claude Code or Codex. I will try my best to minimize the amount of AI-generated code on my projects.
-
 <!---
 luongleafer/luongleafer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
